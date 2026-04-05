@@ -1,0 +1,5 @@
+{
+  "name": "UPI Payment Analyzer AI",
+  "description": "Analyze UPI transactions from SMS and provide smart financial insights, reports, and advice.",
+  "requestFramePermissions": []
+}
